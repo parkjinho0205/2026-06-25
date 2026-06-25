@@ -1,0 +1,31 @@
+<html>
+<head>
+	<title>AI 1기 박진호</title>
+	<script>
+		//숫자 몇개 할래? : "3"
+		//홀수를 몇 번 적었는지 / 짝수를 몇 번 적었는지
+		var Q = Number(prompt("숫자 몇개 할래?"));
+		var total = 0;
+		var jjack = 0;
+		var hol = 0;
+		for (var k = 1; k <= Q; k++){
+			var A = Number(prompt("숫자를 입력해줘"));
+			total += A;
+			
+			document.write(k+"번쨰 숫자 : "+A+"<br>");
+			
+			if (A%2 == 0){
+				jjack++;
+			}	else {
+				hol++
+			}
+			
+		}
+		document.write("total : "+total+"<br>");
+		document.write("jjack : "+jjack+"<br>");
+		document.write("hol : "+hol+"<br>");
+	</script>
+</head>
+<body>
+</body>
+</html>

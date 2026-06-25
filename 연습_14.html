@@ -1,0 +1,31 @@
+<html>
+<head>
+	<title>AI 1기 박진호</title>
+	<script>
+		var str = "가나다라마바사아자차카타파하";
+		var len = str.length;
+		document.write("글자 수 : "+len+"<br>");
+		
+		var result = str.substring(0,4);
+		document.write(result+"<br>");
+		
+		result = str.substring(5);
+		document.write(result+"<br>");
+		
+		if(str.length>5){
+			result = str.substring(0,5)+"...";
+		}
+		document.write(result+"<br>");
+		
+		var position = str.indexOf("아자차");
+		
+		document.write(position+"<br>");
+		//문자열 안에 없는 것 indexOf에 쓰면 -1이 나옴
+		
+		
+		
+	</script>
+</head>
+<body>
+</body>
+</html>
